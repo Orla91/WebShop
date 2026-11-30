@@ -1,1 +1,1 @@
-Orlando Svalina-verzija 1.0
+Orlando Svalina-verzija 3.0
