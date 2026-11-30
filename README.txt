@@ -1,0 +1,1 @@
+Orlando Svalina-verzija 1.0
